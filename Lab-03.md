@@ -30,6 +30,6 @@
 
 * ใน Layout การใส่ String ใน Text ควรใช้เป็นตัวแปร String มากกว่าการ Hard Code เพราะหากมีการใช้ภาษาหลายภาษา จะต้องทำ Layout มากกว่าหนึ่ง Layout ดังนั้นควรสร้าง string.xml
 
-*คลิ๊กขวาที่หน้าจอ Class จะพบว่าสามารถ Generate Code จำพวก Constructor, Getter and Setter ได้
+* คลิ๊กขวาที่หน้าจอ Class จะพบว่าสามารถ Generate Code จำพวก Constructor, Getter and Setter ได้
 
-*ลอง Search ใน Google ว่า Awesome Android UI หรือ Android Arsenal จะได้รูปแบบ Effect UI ที่สวยงาม
+* ลอง Search ใน Google ว่า Awesome Android UI หรือ Android Arsenal จะได้รูปแบบ Effect UI ที่สวยงาม
