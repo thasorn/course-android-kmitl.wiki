@@ -12,4 +12,6 @@
 * ถ้าคิดจะย้อนกลับไปยัง Activity ก่อนหน้า อย่าสร้าง Intent ใหม่ทับ เพราะป็นการสร้าง Activity ใหม่เรื่อยๆและอาจเกิดปัญหา Memory Leak ได้
 ดังนั้นเราควรใช้ finish() แทน
 * Intent สามารถใช้ในการส่งค่าที่ต้องการได้ด้วยคำสั่ง intent.putExtra("xValue", t); โดย t เป็นค่าที่ต้องการ และรับค่าด้วยคำสั่ง getIntent().getIntExtra("xValue", 0); (ที่ใส่ 0 เพื่อกำหนดค่า Default)
+
+### เพิ่มเติม
 * Ctrl + spacebar ใน Android Studio จะทำการ generate โค้ดที่สำคัญบางส่วนได้ เช่น @Override
